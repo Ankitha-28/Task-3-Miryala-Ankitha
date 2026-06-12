@@ -4,13 +4,6 @@
 
 The Random Password Generator is a Python-based application developed as part of the DecodeLabs Industrial Training Program. The project allows users to generate secure and random passwords based on a user-specified length. It demonstrates the use of Python modules, string manipulation, loops, conditional statements, and exception handling to create a practical security-focused application.
 
-## Project Structure
-
-Random Password Generator/
-│
-├── generate.py
-└── README.txt
-
 ## Objective
 
 The objective of this project is to understand the implementation of Python's built-in modules and string manipulation techniques by generating secure passwords that contain uppercase letters, lowercase letters, numbers, and special characters.
@@ -58,9 +51,7 @@ The objective of this project is to understand the implementation of Python's bu
 
 ## Sample Output
 
-========================================
-      RANDOM PASSWORD GENERATOR
-========================================
+======RANDOM PASSWORD GENERATOR======
 
 Enter password length (minimum 4): 12
 
